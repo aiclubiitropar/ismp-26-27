@@ -1,0 +1,10 @@
+{
+  "phase": "LOBBY",
+  "players": [],
+  "seed": 12345,
+  "round": 1,
+  "roundResults": {},
+  "raceStartTime": 1781087762019,
+  "includeIotaCuster": true,
+  "forceEndStep": 636
+}
